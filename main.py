@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 """游戏入口"""
 
 from game import SnakeGame

@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 """蛇的实体逻辑"""
 
 from collections import deque
