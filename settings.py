@@ -1,12 +1,21 @@
+# -*- coding: utf-8 -*-
 """游戏配置常量"""
 
-SCREEN_WIDTH = 600
-SCREEN_HEIGHT = 480
+SCREEN_WIDTH = 1200
+SCREEN_HEIGHT = 960
 SIZE = 20
 LINE_WIDTH = 1
 
 SCOPE_X = (0, SCREEN_WIDTH // SIZE - 1)
 SCOPE_Y = (2, SCREEN_HEIGHT // SIZE - 1)
+# Obstacle positions
+OBSTACLES = [
+    (10, 5), (11, 5), (12, 5), (13, 5), (14, 5),
+    (20, 10), (21, 10), (22, 10), (23, 10), (24, 10),
+    (30, 15), (31, 15), (32, 15), (33, 15), (34, 15),
+    (40, 20), (41, 20), (42, 20), (43, 20), (44, 20),
+    (50, 25), (51, 25), (52, 25), (53, 25), (54, 25),
+]
 
 FOOD_STYLE_LIST = [
     (10, (255, 100, 100)),

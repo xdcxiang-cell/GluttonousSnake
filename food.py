@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 """食物生成与绘制"""
 
 import random
