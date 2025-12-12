@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 """游戏配置常量"""
 
 SCREEN_WIDTH = 600
