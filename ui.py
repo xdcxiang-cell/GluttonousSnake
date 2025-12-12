@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 """界面绘制辅助"""
 
 def print_text(screen, font, x, y, text, fcolor=(255, 255, 255)):

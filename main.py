@@ -1,10 +1,10 @@
-"""游戏入口"""
-
+# -*- coding: utf-8 -*-
 from game import SnakeGame
 
 
-def main() -> None:
-    SnakeGame().run()
+def main():
+    game = SnakeGame()
+    game.run()
 
 
 if __name__ == '__main__':
